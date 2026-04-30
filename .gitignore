@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local app artifacts
+output/
+uploads/
+downloads/
+*.log
+
+# OS and editor noise
+.DS_Store
+.idea/
+.vscode/
